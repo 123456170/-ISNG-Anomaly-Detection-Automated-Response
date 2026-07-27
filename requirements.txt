@@ -1,0 +1,12 @@
+streamlit
+numpy
+pandas
+scikit-learn
+scipy
+networkx
+plotly
+matplotlib
+seaborn
+joblib
+python-dateutil
+pytz
